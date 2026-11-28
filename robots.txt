@@ -1,3 +1,20 @@
 User-agent: *
 Allow: /
+
+# ChatGPT-Suche: Inhalte duerfen gefunden und in Suchantworten verlinkt werden.
+User-agent: OAI-SearchBot
+Allow: /
+
+# Modelltraining separat nicht freigeben.
+User-agent: GPTBot
+Disallow: /
+
+# Vom Nutzer ausgelöste Seitenaufrufe in ChatGPT erlauben.
+User-agent: ChatGPT-User
+Allow: /
+
+# Google-Suche
+User-agent: Googlebot
+Allow: /
+
 Sitemap: https://tarifklar.pages.dev/sitemap.xml
